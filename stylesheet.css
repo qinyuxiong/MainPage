@@ -225,6 +225,12 @@ h2 {
   margin: 6px 0 0;
 }
 
+.contact {
+  margin: 10px 0 0;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
 .bio {
   grid-area: bio;
   padding: 16px 8px 0;
