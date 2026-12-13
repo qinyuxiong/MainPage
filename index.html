@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Yuxiong Qin</title>
+    <meta name="author" content="Yuxiong Qin">
+    <meta name="description" content="Yuxiong Qin — physics-based simulation, high-fidelity and efficient solver algorithms.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Yuxiong Qin">
+    <meta property="og:description" content="Physics-based simulation, high-fidelity and efficient solver algorithms.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page">
+      <!-- 左栏：头像 + 姓名 + 身份 -->
+      <aside class="profile">
+        <a href="images/profile.jpg"><img src="images/profile.jpg" alt="Yuxiong Qin"></a>
+        <h1 class="name">Yuxiong Qin</h1>
+        <p class="affiliation">PhD student, Computer Science<br>City University of Hong Kong</p>
+      </aside>
+
+      <!-- 右栏第一行：简介 -->
+      <header class="bio">
+        <h2>Biography</h2>
+        <p>
+          I am Yuxiong Qin, a PhD student in Computer Science at City University
+          of Hong Kong (CityUHK), supervised by
+          <a href="https://www.cityu.edu.hk/stfprofile/qingfu.zhang.htm">Prof. Qingfu Zhang</a>
+          and co-advised by
+          <a href="https://www.cair-cas.org.hk/article/202">Prof. Zhongkai Zhang</a>
+          at the Hong Kong Institute of Science &amp; Innovation, Chinese Academy
+          of Sciences (HKISI-CAS). My research is largely self-driven, and I
+          enjoy working on problems that are difficult but worthwhile.
+        </p>
+
+        <p>
+          My research focuses on computer graphics, specifically physics-based
+          simulation, aiming to develop high-fidelity and efficient solver
+          algorithms. I design solvers by
+          jointly leveraging problem-specific mechanics, numerical optimization,
+          and GPU parallelism, without relying on physics-based approximations.
+          The resulting algorithms are tailored to both the underlying mechanics
+          and modern GPU architectures.
+        </p>
+
+        <p>
+          I received my B.Eng. in Computer Science from Sichuan University (SCU)
+          in 2016. I then worked as a full-stack game engineer (client, server,
+          engine, etc.) for over six years at Tencent and NetEase. After that, I
+          spent one year as a research assistant at HKISI-CAS before starting my
+          PhD. I have published several first-author papers with co-corresponding
+          authorship in <em>ACM TOG</em>, <em>IEEE TVCG</em>, and <em>Computer
+          Graphics Forum</em>.
+        </p>
+
+        <h3>Interests</h3>
+        <ul>
+          <li>Computer graphics</li>
+          <li>Physics-based simulation</li>
+          <li>Numerical optimization</li>
+          <li>GPU parallel computing</li>
+        </ul>
+
+        <h3>Experience</h3>
+        <ul>
+          <li>City University of Hong Kong, Ph.D. in Computer Science, 2024&ndash;Present</li>
+          <li>HKISI-CAS, Research Assistant, 2023&ndash;2024</li>
+          <li>Tencent &amp; NetEase, Full-stack Game Engineer (client, server, engine)</li>
+          <li>Sichuan University, B.Eng. in Computer Science, 2016</li>
+        </ul>
+      </header>
+
+      <hr class="divider">
+
+      <!-- 右栏第二行：Publication + 论文列表（从头像下方开始） -->
+      <div class="content">
+        <section class="section-header">
+          <h2>Publication</h2>
+        </section>
+
+        <section class="papers">
+
+        <!--
+          论文条目模板：复制整个 <article>...</article> 改内容即可。
+          · 图片统一放在 images/ 下，建议 160x160 或同比例
+        -->
+
+        <article class="paper">
+          <div class="paper-media">
+            <img src="images/schurvbd.jpg" alt="SchurVBD teaser: a dragon simulated with VBD and SchurVBD" width="160" height="160">
+          </div>
+          <div class="paper-info">
+            <a href="https://doi.org/10.1145/3872759" class="papertitle">SchurVBD: Accelerating Vertex Block Descent by Mitigating Pseudo-Stiffness via Local Schur Relaxation</a>
+            <div class="paper-authors"><strong>Yuxiong Qin</strong><sup>*</sup>, Yukun Zhou, Qingfu Zhang, Zhongkai Zhang<sup>*</sup></div>
+            <div class="paper-venue"><em>ACM Transactions on Graphics (TOG)</em>, 2026</div>
+            <div class="paper-links"><a href="https://doi.org/10.1145/3872759">paper</a> / <a href="https://github.com/qinyuxiong/SchurVBD">code</a></div>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper-media">
+            <img src="images/peridynamic.jpg" alt="Peridynamic fracture simulation example" width="160" height="160">
+          </div>
+          <div class="paper-info">
+            <a href="https://doi.org/10.1111/cgf.70503" class="papertitle">Fast Nodal Hessian Computation for Peridynamic Fracture Simulation</a>
+            <div class="paper-authors"><strong>Yuxiong Qin</strong><sup>*</sup>, Qingfu Zhang, Zhongkai Zhang<sup>*</sup></div>
+            <div class="paper-venue"><em>Computer Graphics Forum</em>, 2026</div>
+            <div class="paper-links"><a href="https://doi.org/10.1111/cgf.70503">paper</a></div>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper-media">
+            <img src="images/can.jpg" alt="Elastic simulation with topological changes, solved by CAN" width="160" height="160">
+          </div>
+          <div class="paper-info">
+            <a href="https://doi.org/10.1109/TVCG.2026.3680775" class="papertitle">CAN: A Curvature-Aware Nesterov Optimizer for Fast Elastic Simulation With Topological Changes</a>
+            <div class="paper-authors"><strong>Yuxiong Qin</strong><sup>*</sup>, Huamin Wang, Qingfu Zhang, Zhongkai Zhang<sup>*</sup></div>
+            <div class="paper-venue"><em>IEEE Transactions on Visualization and Computer Graphics (TVCG)</em>, 2026</div>
+            <div class="paper-links"><a href="https://doi.org/10.1109/TVCG.2026.3680775">paper</a></div>
+          </div>
+        </article>
+
+        <p class="paper-note">* Co-corresponding authors.</p>
+
+        </section>
+
+        <footer class="site-footer">
+          <p>
+            Feel free to steal this website's <a href="https://github.com/jonbarron/jonbarron.github.io">source code</a>.
+          </p>
+        </footer>
+      </div>
+    </main>
+  </body>
+</html>
